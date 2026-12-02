@@ -73,5 +73,5 @@ By the end of this course, students should be able to:
 | Dec 3  | Advanced Topic | HW4 due 12/4 |
 |  <tr><th colspan=3>  💯 &nbsp;&nbsp;&nbsp; Final Exam &nbsp;&nbsp;&nbsp; 🏁  </th></tr> |
 | Dec 8  | Retrospective / Project Workday | [PM2.4](./Projects/Project2/PM2.4.md) due 12/9 |
-| Dec 14 | Final Exam / Project Demos | [PM2.5](./Projects/Project2/PM2.5.md) due 12/14 |
+| Dec 14 | Final Exam (Project 2 Demos + Written Exam) | [PM2.5](./Projects/Project2/PM2.5.md) due 12/14 |
 

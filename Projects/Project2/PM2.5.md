@@ -9,6 +9,8 @@ Each project must give a **_6_** minute oral presentation, and up to two minutes
   
 **[Rubric](https://docs.google.com/spreadsheets/d/1dz0ooCYzdCvBeTAN8xG9PgEJLS0-XybZHySdgbnvGc0/edit?usp=sharing)**
 
+**Note:** All final demos will take place during the first half of the final exam period on 12/14, followed by the final exam.
+
 ### __Final Report__
 
 The final report provides a formal overview of your project and the items completed. The report must be no more than 10 pages and follow the International Conference on Software Engineering (ICSE) formatting guidelines (see the [MS Word](https://www.acm.org/binaries/content/assets/publications/word_style/interim-template-style/interim-layout.docx), [Latex](https://www.acm.org/binaries/content/assets/publications/consolidated-tex-template/acmart-primary.zip), and [Overleaf](https://www.overleaf.com/gallery/tagged/acm-official#.WOuOk2e1taQ) templates). The final project report must contain the following:
