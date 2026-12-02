@@ -40,5 +40,5 @@ For major code contributions, please submit a pull request to the repository (fo
 
 You must include a brief report summarizing at least two _standup meeting notes **for each participant**_, a _retrospective_ of the current milestone, and _sprint planning_ of prioritized tasks for the next milestone. Please upload this to Canvas or clearly describe in your repository where the progress report is located.
 
-**Due: December 4 at 11:59pm**
+**Due: December 9 at 11:59pm**
 - [ ] Progress Report
