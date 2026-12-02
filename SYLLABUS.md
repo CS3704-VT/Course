@@ -29,7 +29,7 @@ Students may contact the teaching staff via email. Expect a response within 1-2 
 
 ### Course Information
 
-* **Meeting Time and Location:** Tuesdays and Thursdays at 9:30 - 10:45 AM in HITT 240
+* **Meeting Time and Location:** Tuesdays and Thursdays at 9:30 - 10:45 AM in HITT 340
 * **Prerequisites/Corequisites:** CS 2114
 * **Knowledge Expectations:** Proficiency in a high-level programming language (i.e. Python, Java, C/C++, JavaScript, etc.)
 
@@ -50,7 +50,7 @@ The course will consist of traditional lectures, practical workshop experiences,
 There will be two course projects this semester to provide practical experiences with implementing and maintaining software projects, applying concepts discussed in class. Details about the projects will be released in class throughout the semester.
 
 #### Exams
-There will be two exams for the course. The midterm exam will be an open-book, open-notes timed Canvas quiz held online. The final exam will be closed-book, closed-notes and most likely hand-written. Each exam will cover all course materials (lectures, workshops, and homeworks) except for guest lectures to the date of the exam. Missed exams cannot be made up without an official university excuse.
+There will be two exams for the course. The midterm exam will be an open-book, open-notes timed Canvas quiz held online. The final exam will be closed-book, closed-notes and hand-written. Each exam will cover all course materials (lectures, workshops, and homeworks) except for guest lectures to the date of the exam. Missed exams cannot be made up without an official university excuse.
 
 #### Exam Policy and Honor Pledge
 Do not work on the exam with anyone else nor provide information about the exam to others or receive information from others. Collaboration between students is forbidden on the exam. You must work alone.

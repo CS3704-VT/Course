@@ -5,9 +5,9 @@ This project milestone will focus on the final submissions of your project.
 
 ### __Demo__
 
-Each project must give an **_10_** minute oral presentation, and up to two minutes for Q&A. The presentation must include the original problem and solution, an explanation of the enhancements made and why, a demo your project, a discussion limitations and future work, etc. All project team members must participate in the final demo. The slides for your presentation are due _before_ the final exam period December 14th. The order of talks will be randomly selected immediately before class. Please be on time.
+Each project must give a **_6_** minute oral presentation, and up to two minutes for Q&A. The presentation must include the original problem and solution, an explanation of the enhancements made and why, a demo your project, a discussion limitations and future work, etc. All project team members must participate in the final demo. The slides for your presentation are due _before_ the final exam period December 14th. The order of talks will be randomly selected immediately before class. Please be on time.
   
-**Rubric: TBD**
+**[Rubric](https://docs.google.com/spreadsheets/d/1dz0ooCYzdCvBeTAN8xG9PgEJLS0-XybZHySdgbnvGc0/edit?usp=sharing)**
 
 ### __Final Report__
 
