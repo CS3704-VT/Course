@@ -35,7 +35,7 @@ By the end of this course, students should be able to:
 | <tr><th colspan=3> 👨‍💻 &nbsp;&nbsp;&nbsp; Intro to Software Engineering &nbsp;&nbsp;&nbsp; 👩‍💻 </th></tr> |
 | Aug 25  | [Introduction + Software Development Lifecycle](./resources/lectures/Introduction.pdf) |  |
 | Aug 27  | [SE Processes + CS3704 Install-Fest](./resources/lectures/Software_Process.pdf) | |
-| Sept 1  | [Workshop] SE Basics |  |
+| Sept 1  | [Workshop] [SE Basics](https://github.com/chbrown13/labspace-se-basics) |  |
 | Sept 3  |  Project Workday | [PM1.0](./Projects/Project1/PM1.0.md), [HW0](./HWs/HW0.md) due 9/4 |
 | <tr><th colspan=3> 📜 &nbsp;&nbsp;&nbsp; Requirements &nbsp;&nbsp;&nbsp; 📖 </th></tr> |
 | Sept 8  | [Project Management + Requirements Elicitation](./resources/lectures/Project-Management_Requirements-Elicitation.pdf) |  |
@@ -53,24 +53,24 @@ By the end of this course, students should be able to:
 | Oct 8   | Project Workday | [PM2.0](./Projects/Project2/PM2.0.md) due 10/9  |
 | Oct 13  | [Implementation + Maintenance](./resources/lectures/Implementation-Maintenance.pdf) | [HW2](./HWs/HW2.md) due 10/14 |
 | Oct 15  | [Guest Lecture] Matt McHugh |  |
-| Oct 20  | [Workshop] [AI Writing Code](./resources/lectures/AI-Writing-Code.pdf)  |  |
+| Oct 20  | [Workshop] [AI Writing Code](./resources/lectures/AI-Code-Generation.pdf)  |  |
 | Oct 22  | [Guest Lecture] Ben Nelson  | [PM2.1](./Projects/Project2/PM2.1.md) due 10/23 |
 | <tr><th colspan=3>  🧪 &nbsp;&nbsp;&nbsp; Testing and Deployment &nbsp;&nbsp;&nbsp; 🚀  </th></tr> |
 | Oct 27  | ~~[Workshop] Code Quality and Analysis~~ (class cancelled) |  |
-| Oct 29  | [Testing](./resources/lectures/Testing.pdf) |  HW3 due 10/30 |
+| Oct 29  | [Testing](./resources/lectures/Testing.pdf) |  [HW3](./HWs/HW3.md) due 10/30 |
 | Nov 3   | [CI/CD and Deployment](./resources/lectures/CI-CD_Deployment.pdf) | |
 | Nov 5   | [Guest Lecture] Mike Irwin | [PM2.2](./Projects/Project2/PM2.2.md) due 11/6 |
-| Nov 10  | [Workshop] Testing and Debugging | |
+| Nov 10  | [Workshop] [Testing and Debugging](https://github.com/chbrown13/labspace-testing) | |
 |  <tr><th colspan=3>  🔍 &nbsp;&nbsp;&nbsp; Advanced Topics &nbsp;&nbsp;&nbsp; 👀 </th></tr> |
 | Nov 12  | [Guest Lecture] Bilal Aziz |  | 
-| Nov 17  | Human Aspects of Software Engineering |   |
-| Nov 19  | Evidence-Based Software Engineering | [PM2.3](./Projects/Project2/PM2.3.md) due 11/20 |
+| Nov 17  | [Human Aspects of Software Engineering](./resources/lectures/Human-Aspects.pdf) |   |
+| Nov 19  | [Evidence-Based Software Engineering](./resources/lectures/Evidence-Based_SE.pdf) | [PM2.3](./Projects/Project2/PM2.3.md) due 11/20 |
 |  <tr><th colspan=3> Thanksgiving Break </th></tr> |
 | Nov 24 | 🦃 THANKSGIVING BREAK, NO CLASS 🙏🏿 | |
 | Nov 26 | 🦃 THANKSGIVING BREAK, NO CLASS 🙏🏿 | |
 |  <tr><th colspan=3> 👀 &nbsp;&nbsp;&nbsp; Emerging Topics &nbsp;&nbsp;&nbsp; 🔍 </th></tr> |
 | Dec 1  | [Guest Lecture] David Bates  |  |
-| Dec 3  | Advanced Topic | HW4 due 12/4 |
+| Dec 3  | [Advanced Topics + Exam Review](./resources/lectures/Advanced_Topics.pdf) | [HW4](./HWs/HW4.md) due 12/4 |
 |  <tr><th colspan=3>  💯 &nbsp;&nbsp;&nbsp; Final Exam &nbsp;&nbsp;&nbsp; 🏁  </th></tr> |
 | Dec 8  | Retrospective / Project Workday | [PM2.4](./Projects/Project2/PM2.4.md) due 12/9 |
 | Dec 14 | Final Exam (Project 2 Demos + Written Exam) | [PM2.5](./Projects/Project2/PM2.5.md) due 12/14 |
